@@ -21,5 +21,5 @@ CREATE TABLE Employee (
  SELECT *
  FROM Employee;
 
-
+0
 
